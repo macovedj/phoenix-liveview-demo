@@ -1,0 +1,5 @@
+[tasks.setup]
+run = "mix deps.get && mix compile"
+
+[tasks.server]
+run = "mix phx.server"
