@@ -3,5 +3,5 @@ version = 1
 [[commands.source]]
 id = "elixir"
 registry = "wa-test.dev/macovedj/elixir"
-version = "1.20.4-devenv.3"
-digest = "sha256:0d8b88473a598cfd52f2680cc9c504c147b6166eb405df46b55811cf5d39ae83"
+version = "1.20.4-devenv.4"
+digest = "sha256:512358477e3abd75fab3561af0c2516cf1c74224096fa824b30c0ad746bb123d"
