@@ -1,3 +1,5 @@
+version = 1
+
 [[commands.source]]
 id = "elixir"
 registry = "wa-test.dev/macovedj/elixir"
