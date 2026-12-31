@@ -1,6 +1,6 @@
 [[commands.source]]
 id = "elixir"
-registry = "wa-staging.dev/macovedj/elixir"
+registry = "wa-test.dev/macovedj/elixir"
 version = "1.20.4-devenv.2"
 digest = "sha256:c9bb2fcd0606a069b2d39daf14472d86c673566c082bd8ab4321d3e27d738456"
 
